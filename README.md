@@ -1,34 +1,42 @@
-# Hi everyone, I'm Leonard - aka coglescode 👋   
-<!--
-**coglescode/coglescode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Leonard, aka coglescode 👋
 
-Here are some ideas to get you started:
-- 🤔 I’m looking for help with ...
-- 📫 How to reach me: ...
- 😄 Pronouns: ...
--->
+```console
+$ whoami
+Cloud Developer dedicated to stable infrastructure.
+```
 
-- 🔭 I'm looking forward to manage your HPC environment or cloud solutions in the future.
-<!-- I’m currently working on an olnine shop web applicaton that I'm planing to publish for you to test, mean while check this project [Ecollege](https://capstone-production.up.railway.app/). -->
-- 🌱 I'm officially a Cloud Developer with a passion for infrastructure and HPC environments.
-<!-- 👯 I’m looking to grow my skills as fast as possible. 
-<!-- 💬 Ask me about the course if you're interested. I will do my best to answer your questions. I want to check how my learning curve is doing by explaining to others. 😄 
-<!-- ⚡ Fun fact: I'm into 3D printing [follow me](https://instagram.com/cogles3dprint). -->
+### 🛠️ Tools I use
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
-<!--
-### Connect with me. :arrow_heading_down:
+<table>
+<tr>
+<td width="50%">
 
-[![globe](/assets/images/globe.svg)][website]
-[![instagram](/assets/images/instagram.svg)][instagram]
-[![linkedin](/assets/images/linkedin.svg)][linkedin]
+### 🚀 FSOApp
+Family activity planner (.NET MVC + PostgreSQL).
 
-[website]: https://www.coglescode.com
-[instagram]: https://instagram.com/coglescode
-[linkedin]: https://www.linkedin.com/in/leo-leito-b57884239/  
--->
-<!-- ### Languages and tools I use. :arrow_heading_down: -->
+**Infra:** Terraform → Azure Kubernetes Service<br>
+*Capstone, Cloud Developer 2023*
 
+[Source →](https://codeberg.org/coglescode/fsoapp)
+</td>
+<td width="50%">
 
-<Blogs Post>
-<BLOG-POST-LIST:START>
-<BLOG-POST-LIST:END>
+### 🎓 Ecollege
+E-learning platform built with Django.
+
+**Stack:** Django, Python, JavaScript<br>
+*CS50 Web final project*
+
+[Live demo →](https://ecollege.coglescode.com) · [Source →](https://github.com/coglescode/ecollege)
+</td>
+</tr>
+</table>
+
+### 📫 Connect with me
+[![linkedin](/assets/images/linkedin.svg)](https://www.linkedin.com/in/leo-leito-b57884239/)
